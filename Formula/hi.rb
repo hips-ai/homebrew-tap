@@ -4,23 +4,23 @@
 class Hi < Formula
   desc "HIPS's command-line tool: sign in, list models, start coding agents on HIPS"
   homepage "https://hips.com"
-  version "0.1.47"
+  version "0.1.48"
 
   on_macos do
     on_arm do
-      url "https://github.com/hips-ai/hi-releases/releases/download/v0.1.47/hi-0.1.47-macos-arm64"
-      sha256 "bed39b2ef21b909b2c4669060a5ea79c029afca0f5752a40ab701dd9f91e482d"
+      url "https://github.com/hips-ai/hi-releases/releases/download/v0.1.48/hi-0.1.48-macos-arm64"
+      sha256 "73ff4e80046b69a496768ffdcb16007d2d9da19cb603cac43de05fa6bbbb4457"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/hips-ai/hi-releases/releases/download/v0.1.47/hi-0.1.47-linux-x64"
-      sha256 "8e1176b84d3e0949917f4f3b40a33643d34254cdc543a1c3be8799241e3021e0"
+      url "https://github.com/hips-ai/hi-releases/releases/download/v0.1.48/hi-0.1.48-linux-x64"
+      sha256 "7d94823557d4ff22721c003e4adf7cd2dfccf1283631b936bf27c745e9231597"
     end
     on_arm do
-      url "https://github.com/hips-ai/hi-releases/releases/download/v0.1.47/hi-0.1.47-linux-arm64"
-      sha256 "a6f31dba83513f90819864b3c95572cf3cca111aec9e13f9053443aa0d22053a"
+      url "https://github.com/hips-ai/hi-releases/releases/download/v0.1.48/hi-0.1.48-linux-arm64"
+      sha256 "8ac7cc10b01154b2464f4b37c4415d31d7ff44467a3c573a81434ae0233bd631"
     end
   end
 
